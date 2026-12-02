@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0202-happy-number) |
 | [0292-nim-game](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0292-nim-game) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 ## Recursion
 |  |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0344-reverse-string) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Sliding Window
 |  |
 | ------- |
@@ -514,6 +516,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0191-number-of-1-bits) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0832-flipping-an-image](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0832-flipping-an-image) |
 ## Simulation
 |  |
