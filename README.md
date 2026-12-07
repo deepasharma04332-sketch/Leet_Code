@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0392-is-subsequence) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Sliding Window
 |  |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0455-assign-cookies) |
 | [0832-flipping-an-image](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0832-flipping-an-image) |
 ## Binary Search
@@ -300,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0140-word-break-ii](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0140-word-break-ii) |
 | [0221-maximal-square](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0221-maximal-square) |
+| [0392-is-subsequence](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0392-is-subsequence) |
 ## Stack
 |  |
 | ------- |
