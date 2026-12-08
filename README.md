@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0392-is-subsequence) |
+| [0402-remove-k-digits](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0402-remove-k-digits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Sliding Window
 |  |
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0145-binary-tree-postorder-traversal) |
+| [0402-remove-k-digits](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0496-next-greater-element-i) |
 ## Bracket Sequences
 |  |
@@ -439,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0134-gas-station) |
+| [0402-remove-k-digits](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0455-assign-cookies) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0860-lemonade-change](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0860-lemonade-change) |
@@ -504,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0084-largest-rectangle-in-histogram) |
+| [0402-remove-k-digits](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/deepasharma04332-sketch/Leet_Code/tree/master/0496-next-greater-element-i) |
 ## Counting
 |  |
